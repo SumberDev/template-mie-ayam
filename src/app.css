@@ -1,0 +1,376 @@
+/*
+ * Token desain Mie Ayam Bangjo: plat baja bordes, oranye keselamatan, sudut terpotong.
+ * QA membaca --color-primary* dan --color-accent*: hue 190 sampai 300 ditolak (tidak dipakai di sini).
+ */
+@import 'tailwindcss';
+
+@font-face {
+	font-family: 'Montserrat Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'Montserrat Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/montserrat/files/montserrat-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Public Sans Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'Public Sans Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('@fontsource-variable/public-sans/files/public-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Montserrat Fallback';
+	src: local('Arial');
+	size-adjust: 113%;
+	ascent-override: 85%;
+	descent-override: 22%;
+	line-gap-override: 0%;
+}
+@font-face {
+	font-family: 'Public Sans Fallback';
+	src: local('Arial');
+	size-adjust: 103%;
+	ascent-override: 93%;
+	descent-override: 21%;
+	line-gap-override: 0%;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Public Sans Variable', 'Public Sans Fallback', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Montserrat Variable', 'Montserrat Fallback', ui-sans-serif, system-ui, sans-serif;
+
+	/* Primer: oranye keselamatan */
+	--color-primary-50: oklch(0.975 0.02 70);
+	--color-primary-100: oklch(0.945 0.05 68);
+	--color-primary-200: oklch(0.895 0.09 62);
+	--color-primary-300: oklch(0.83 0.14 55);
+	--color-primary-400: oklch(0.76 0.17 50);
+	--color-primary-500: oklch(0.68 0.19 45);
+	--color-primary-600: oklch(0.6 0.185 43);
+	--color-primary-700: oklch(0.5 0.165 42);
+	--color-primary-800: oklch(0.42 0.13 42);
+	--color-primary-900: oklch(0.35 0.1 42);
+	--color-primary-950: oklch(0.25 0.07 42);
+
+	/* Aksen: kuning peringatan */
+	--color-accent-50: oklch(0.985 0.03 100);
+	--color-accent-100: oklch(0.96 0.075 98);
+	--color-accent-200: oklch(0.93 0.12 96);
+	--color-accent-300: oklch(0.89 0.145 95);
+	--color-accent-400: oklch(0.85 0.155 95);
+	--color-accent-500: oklch(0.82 0.15 95);
+	--color-accent-600: oklch(0.7 0.14 88);
+	--color-accent-700: oklch(0.58 0.125 80);
+	--color-accent-800: oklch(0.47 0.1 75);
+	--color-accent-900: oklch(0.39 0.08 72);
+	--color-accent-950: oklch(0.27 0.055 70);
+
+	--radius-md: 3px;
+	--radius-lg: 4px;
+	--radius-xl: 5px;
+	--radius-2xl: 6px;
+	--radius-card: 6px;
+	--shadow-card: none;
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.935 0.006 75);
+	--surface: oklch(0.977 0.004 75);
+	--surface-2: oklch(0.9 0.008 75);
+	--line: oklch(0.8 0.01 70);
+	--rule: oklch(0.3 0.012 55);
+	--ink: oklch(0.24 0.012 55);
+	--fg: oklch(0.24 0.012 55);
+	--muted: oklch(0.43 0.012 60);
+	--primary: oklch(0.5 0.165 42);
+	--primary-fg: oklch(0.99 0.005 70);
+	--primary-soft: oklch(0.925 0.05 66);
+	--primary-soft-fg: oklch(0.38 0.1 42);
+	--signal: oklch(0.68 0.19 45);
+	--signal-fg: oklch(0.2 0.02 50);
+	--accent: oklch(0.82 0.15 95);
+	--accent-fg: oklch(0.25 0.04 80);
+	--ring: oklch(0.5 0.165 42);
+	--plate: oklch(0.2 0.01 55);
+	--plate-fg: oklch(0.96 0.006 75);
+	--ok: oklch(0.45 0.12 150);
+	--warn: oklch(0.45 0.1 75);
+	--bad: oklch(0.5 0.18 27);
+	--info: oklch(0.45 0.08 185);
+	--c1: oklch(0.68 0.19 45);
+	--c2: oklch(0.83 0.15 95);
+	--c3: oklch(0.5 0.09 55);
+	--c4: oklch(0.65 0.02 70);
+	--c5: oklch(0.55 0.17 28);
+	--c6: oklch(0.58 0.11 140);
+	--grid: oklch(0.3 0.012 55 / 0.14);
+	--tread: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cg fill='black' fill-opacity='0.055'%3E%3Crect x='2' y='6.25' width='12' height='3.5' rx='1.75' transform='rotate(45 8 8)'/%3E%3Crect x='18' y='6.25' width='12' height='3.5' rx='1.75' transform='rotate(-45 24 8)'/%3E%3Crect x='2' y='22.25' width='12' height='3.5' rx='1.75' transform='rotate(-45 8 24)'/%3E%3Crect x='18' y='22.25' width='12' height='3.5' rx='1.75' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark {
+	--page: oklch(0.185 0.008 60);
+	--surface: oklch(0.23 0.009 60);
+	--surface-2: oklch(0.275 0.01 60);
+	--line: oklch(0.36 0.01 60);
+	--rule: oklch(0.66 0.014 70);
+	--ink: oklch(0.95 0.006 80);
+	--fg: oklch(0.95 0.006 80);
+	--muted: oklch(0.76 0.012 70);
+	--primary: oklch(0.77 0.16 55);
+	--primary-fg: oklch(0.2 0.02 50);
+	--primary-soft: oklch(0.31 0.06 50);
+	--primary-soft-fg: oklch(0.88 0.09 62);
+	--signal: oklch(0.72 0.18 48);
+	--signal-fg: oklch(0.18 0.02 50);
+	--accent: oklch(0.85 0.155 95);
+	--accent-fg: oklch(0.22 0.04 80);
+	--ring: oklch(0.77 0.16 55);
+	--plate: oklch(0.12 0.008 60);
+	--plate-fg: oklch(0.95 0.006 80);
+	--ok: oklch(0.78 0.13 150);
+	--warn: oklch(0.85 0.14 90);
+	--bad: oklch(0.74 0.15 28);
+	--info: oklch(0.78 0.09 185);
+	--c1: oklch(0.72 0.18 48);
+	--c2: oklch(0.86 0.15 95);
+	--c3: oklch(0.66 0.1 60);
+	--c4: oklch(0.7 0.02 70);
+	--c5: oklch(0.7 0.16 28);
+	--c6: oklch(0.72 0.12 140);
+	--grid: oklch(0.95 0.006 80 / 0.12);
+	--tread: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cg fill='white' fill-opacity='0.045'%3E%3Crect x='2' y='6.25' width='12' height='3.5' rx='1.75' transform='rotate(45 8 8)'/%3E%3Crect x='18' y='6.25' width='12' height='3.5' rx='1.75' transform='rotate(-45 24 8)'/%3E%3Crect x='2' y='22.25' width='12' height='3.5' rx='1.75' transform='rotate(-45 8 24)'/%3E%3Crect x='18' y='22.25' width='12' height='3.5' rx='1.75' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-rule: var(--rule);
+	--color-ink: var(--ink);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-signal: var(--signal);
+	--color-signal-fg: var(--signal-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-plate: var(--plate);
+	--color-plate-fg: var(--plate-fg);
+	--color-ok: var(--ok);
+	--color-warn: var(--warn);
+	--color-bad: var(--bad);
+	--color-info: var(--info);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-behavior: smooth;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply font-sans text-fg antialiased;
+		background-color: var(--page);
+		background-image: var(--tread);
+		background-size: 32px 32px;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+	}
+	:focus-visible {
+		outline: 3px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-300);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan bukan bahasa bawaan (diatur static/theme-init.js). */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+.sd-toast-in {
+	animation: sd-toast-in 200ms steps(5, end);
+}
+@keyframes sd-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+
+/* ---------- Motif: pita hazard, sudut terpotong, plat ---------- */
+.hazard {
+	background-image: repeating-linear-gradient(-45deg, var(--signal) 0 12px, var(--plate) 12px 24px);
+}
+.hazard-thin {
+	background-image: repeating-linear-gradient(-45deg, var(--signal) 0 6px, transparent 6px 12px);
+}
+.plate {
+	background-color: var(--plate);
+	color: var(--plate-fg);
+}
+
+/* Panel bersudut terpotong (kanan atas). Garis diagonal digambar oleh ::after supaya tepi tetap utuh. */
+.cut {
+	--cut: 14px;
+	position: relative;
+	clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+}
+.cut::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: var(--cut);
+	height: var(--cut);
+	pointer-events: none;
+	background: linear-gradient(to bottom left, transparent calc(50% - 1px), var(--cut-line, var(--rule)) calc(50% - 1px), var(--cut-line, var(--rule)) calc(50% + 1px), transparent calc(50% + 1px));
+}
+.cut-bl {
+	--cut: 14px;
+	position: relative;
+	clip-path: polygon(0 0, 100% 0, 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+}
+.cut-bl::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: var(--cut);
+	height: var(--cut);
+	pointer-events: none;
+	background: linear-gradient(to top right, transparent calc(50% - 1px), var(--cut-line, var(--rule)) calc(50% - 1px), var(--cut-line, var(--rule)) calc(50% + 1px), transparent calc(50% + 1px));
+}
+.cut-sm {
+	--cut: 9px;
+}
+
+.dots {
+	background-image: radial-gradient(circle, currentColor 1.3px, transparent 1.7px);
+	background-size: 8px 4px;
+	background-repeat: repeat-x;
+	background-position: 0 70%;
+	opacity: 0.6;
+}
+
+/* Penghitung mekanis dan indikator ketik */
+@keyframes sd-blink {
+	50% {
+		opacity: 0;
+	}
+}
+.sd-blink {
+	animation: sd-blink 1s steps(1, end) infinite;
+}
+@keyframes sd-ticker {
+	to {
+		transform: translateX(-50%);
+	}
+}
+.sd-ticker {
+	animation: sd-ticker 40s linear infinite;
+}
+@keyframes sd-draw {
+	from {
+		stroke-dashoffset: var(--len, 400);
+	}
+	to {
+		stroke-dashoffset: 0;
+	}
+}
+.sd-draw {
+	stroke-dasharray: var(--len, 400);
+	animation: sd-draw 1.2s steps(24, end) both;
+}
+@keyframes sd-grow {
+	from {
+		transform: scaleY(0);
+	}
+}
+.sd-grow {
+	transform-origin: bottom;
+	animation: sd-grow 0.6s steps(8, end) both;
+}
+
+/* Foto: ikut tema gelap */
+.photo {
+	transition: filter 0.2s;
+}
+.dark .photo {
+	filter: brightness(0.94) saturate(1.04);
+}
+
+/* Cincin carousel 3D */
+.ring-stage {
+	perspective: 1100px;
+	touch-action: pan-y;
+}
+.ring-rot {
+	transform-style: preserve-3d;
+	transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ring-rot[data-dragging='true'] {
+	transition: none;
+}
+.ring-face {
+	backface-visibility: hidden;
+}
+.cut:focus-visible,
+.cut-bl:focus-visible {
+	outline-offset: -4px;
+}

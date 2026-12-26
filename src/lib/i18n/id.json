@@ -1,0 +1,723 @@
+{
+	"brand": {
+		"name": "Mie Ayam Bangjo",
+		"kind": "Mie Ayam",
+		"short": "Bangjo"
+	},
+	"meta": {
+		"description": "Mie Ayam Bangjo, kedai mie ayam di pojok lampu merah Pandanaran, Semarang. Mie digiling subuh, ayam kecap dimasak pelan, buka setiap hari mulai pukul 06.00."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"dashboard": "Beranda",
+		"produksi": "Produksi Mie",
+		"penjualan": "Penjualan Porsi",
+		"bahan": "Stok Bahan",
+		"gerobak": "Cabang & Gerobak",
+		"laba": "Laporan Laba",
+		"settings": "Pengaturan"
+	},
+	"navbar": {
+		"search": "Cari halaman",
+		"profile": "Profil saya",
+		"logout": "Keluar"
+	},
+	"action": {
+		"save": "Simpan",
+		"saveChanges": "Simpan perubahan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan."
+	},
+	"toast": {
+		"saved": "Perubahan disimpan.",
+		"created": "Data baru ditambahkan.",
+		"updated": "Data diperbarui.",
+		"deleted": "Data dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan email yang valid.",
+		"phone": "Masukkan nomor HP yang valid, mulai 08.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka 0 atau lebih.",
+		"agree": "Centang persetujuan dulu."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"businessName": "Nama usaha",
+		"phone": "Nomor HP",
+		"address": "Alamat"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"sold": "Habis terjual",
+		"little": "Sisa tipis",
+		"much": "Sisa banyak",
+		"empty": "Habis",
+		"low": "Menipis",
+		"safe": "Aman",
+		"cart_open": "Buka",
+		"cart_closed": "Tutup",
+		"cart_service": "Perawatan",
+		"remit_ok": "Pas",
+		"remit_short": "Kurang",
+		"remit_closed": "Libur"
+	},
+	"variant": {
+		"biasa": "Mie ayam biasa",
+		"bakso": "Mie ayam bakso",
+		"pangsit": "Mie ayam pangsit",
+		"ceker": "Mie ayam ceker",
+		"komplit": "Mie ayam komplit"
+	},
+	"pay": {
+		"cash": "Tunai",
+		"qris": "QRIS"
+	},
+	"weekday": {
+		"d1": "Sen",
+		"d2": "Sel",
+		"d3": "Rab",
+		"d4": "Kam",
+		"d5": "Jum",
+		"d6": "Sab",
+		"d0": "Min"
+	},
+	"col": {
+		"date": "Tanggal",
+		"id": "Kode",
+		"cart": "Titik jual",
+		"status": "Status",
+		"total": "Total"
+	},
+	"prod": {
+		"col": {
+			"batch": "Giling",
+			"flour": "Terigu (kg)",
+			"egg": "Telur (butir)",
+			"noodle": "Mie jadi (kg)",
+			"portion": "Takaran",
+			"sold": "Terjual (kg)",
+			"left": "Sisa (kg)"
+		},
+		"batch": {
+			"pagi": "Subuh 04.30",
+			"siang": "Siang 11.00"
+		},
+		"add": "Catat giling",
+		"search": "Cari kode atau tanggal",
+		"filter": "Semua status sisa",
+		"s": {
+			"noodle": "Mie hari ini",
+			"left": "Sisa hari ini",
+			"flour": "Terigu terpakai",
+			"portions": "Porsi tergiling",
+			"portionsHint": "dari mie yang terjual, takaran 110 g"
+		}
+	},
+	"sales": {
+		"col": {
+			"time": "Jam",
+			"variant": "Varian",
+			"qty": "Porsi",
+			"price": "Harga",
+			"pay": "Bayar"
+		},
+		"add": "Catat penjualan",
+		"search": "Cari kode, varian, atau titik jual",
+		"filter": "Semua varian",
+		"s": {
+			"perDay": "Porsi per hari",
+			"mix": "Komposisi varian",
+			"pay": "Tunai vs QRIS",
+			"portions": "porsi"
+		}
+	},
+	"stock": {
+		"col": {
+			"name": "Bahan",
+			"cat": "Jenis",
+			"stock": "Stok",
+			"min": "Minimum",
+			"lastBuy": "Belanja terakhir",
+			"supplier": "Pemasok",
+			"unit": "Satuan"
+		},
+		"cat": {
+			"protein": "Protein",
+			"veg": "Sayur",
+			"spice": "Bumbu",
+			"staple": "Bahan pokok",
+			"drink": "Minuman",
+			"energy": "Energi",
+			"pack": "Kemasan"
+		},
+		"add": "Tambah bahan",
+		"search": "Cari bahan atau pemasok",
+		"filter": "Semua status stok",
+		"s": {
+			"low": "Perlu belanja",
+			"lowHint": "{empty} bahan sudah habis",
+			"ratio": "Paling menipis (% dari minimum)",
+			"status": "Status stok",
+			"items": "bahan"
+		}
+	},
+	"cart": {
+		"col": {
+			"seller": "Penjual",
+			"portions": "Porsi",
+			"due": "Seharusnya",
+			"paid": "Setoran"
+		},
+		"add": "Catat setoran",
+		"search": "Cari penjual atau tanggal",
+		"filter": "Semua titik jual",
+		"portionsToday": "porsi hari ini",
+		"s": {
+			"rank": "Setoran 7 hari",
+			"status": "Status titik jual",
+			"points": "titik",
+			"short": "Setoran kurang",
+			"shortYes": "Perlu dicek",
+			"shortNo": "Semua pas"
+		}
+	},
+	"profit": {
+		"col": {
+			"portions": "Porsi",
+			"revenue": "Omzet",
+			"cogs": "Harga pokok",
+			"gas": "Gas",
+			"rent": "Sewa",
+			"profit": "Laba",
+			"margin": "Margin"
+		},
+		"add": "Catat laba harian",
+		"search": "Cari kode, tanggal, atau titik jual",
+		"s": {
+			"trend": "Laba harian",
+			"margin": "Margin",
+			"target": "target 25%",
+			"cost": "Ke mana uangnya"
+		}
+	},
+	"dash": {
+		"website": "Lihat website",
+		"kpiLabel": "Angka hari ini",
+		"kpi": {
+			"revenue": "Omzet",
+			"portions": "Porsi",
+			"noodle": "Mie",
+			"profit": "Laba",
+			"left": "Mie sisa"
+		},
+		"portions": {
+			"title": "Porsi per varian"
+		},
+		"period": "Periode",
+		"days": "{n} hari",
+		"unit": "porsi",
+		"rank": {
+			"title": "Varian terlaris"
+		},
+		"guests": {
+			"title": "Pelanggan",
+			"returning": "Kembali",
+			"new": "Baru",
+			"center": "30 hari"
+		},
+		"heat": {
+			"title": "Jam sibuk"
+		},
+		"map": {
+			"title": "Denah kedai",
+			"label": "Denah kedai dan gerobak. Pilih ruang untuk membuka halamannya.",
+			"kg": "{n} kg hari ini",
+			"portions": "{n} porsi hari ini",
+			"short": "{n} bahan perlu belanja",
+			"points": "{n} titik jual",
+			"door": "Pintu",
+			"street": "Jl. Pandanaran"
+		},
+		"target": {
+			"title": "Target 30 hari",
+			"sub": "dari target",
+			"done": "Tercapai",
+			"goal": "Target"
+		},
+		"trend": {
+			"title": "Omzet harian",
+			"now": "30 hari ini",
+			"prev": "30 hari sebelumnya"
+		}
+	},
+	"settings": {
+		"profile": "Profil usaha",
+		"appearance": "Tampilan",
+		"theme": "Tema",
+		"language": "Bahasa",
+		"notifications": "Pemberitahuan",
+		"notifLow": "Bahan menipis",
+		"notifShort": "Setoran kurang",
+		"notifDaily": "Ringkasan harian"
+	},
+	"error": {
+		"notFound": "Halaman tidak ketemu",
+		"description": "Alamat yang Anda buka tidak ada. Mungkin mangkuknya sudah habis.",
+		"home": "Ke beranda website"
+	},
+	"auth": {
+		"back": "Kembali ke website",
+		"greeting": "Panel admin Mie Ayam Bangjo",
+		"demoNote": "Halaman contoh: tidak ada data yang dikirim ke server.",
+		"login": {
+			"title": "Masuk panel",
+			"subtitle": "Untuk pemilik dan penjual gerobak.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Penjual baru?",
+			"register": "Daftar",
+			"success": "Berhasil masuk."
+		},
+		"register": {
+			"title": "Daftar penjual",
+			"subtitle": "Minta akses panel untuk gerobak atau cabang Anda.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju mengikuti aturan setoran harian.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Masukkan email akun. Tautan atur ulang kami kirim ke sana.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Cek email Anda",
+			"sentText": "Jika {email} terdaftar, tautan atur ulang sudah dikirim."
+		}
+	},
+	"landing": {
+		"title": "Mie Ayam Bangjo: mie digiling subuh di pojok lampu merah Pandanaran, Semarang",
+		"nav": {
+			"label": "Menu halaman",
+			"menu": "Menu",
+			"dapur": "Dapur",
+			"tarif": "Tarif",
+			"tanya": "Tanya",
+			"lokasi": "Lokasi",
+			"order": "Pesan",
+			"login": "Masuk",
+			"loginFull": "Masuk untuk staf",
+			"open": "Buka menu halaman",
+			"close": "Tutup menu halaman"
+		},
+		"hero": {
+			"kind": "Mie Ayam",
+			"name": "Bangjo",
+			"lead": "Mie digiling subuh tadi, ayam kecap dimasak pelan, kuah bening dari kaldu ceker. Di pojok lampu merah Pandanaran, Semarang.",
+			"order": "Pesan semangkuk",
+			"menu": "Lihat menu",
+			"visual": "Semangkuk mie ayam bertabur daun bawang di atas alas baja",
+			"covers": [
+				{
+					"k": "c1",
+					"title": "Ayam kecap manis-gurih",
+					"text": "Mie ayam biasa, Rp 18.000"
+				},
+				{
+					"k": "c2",
+					"title": "Pangsit goreng renyah",
+					"text": "Tiga potong, Rp 6.000"
+				},
+				{
+					"k": "c3",
+					"title": "Buka 06.00 sampai 14.00",
+					"text": "Pojok bangjo Jl. Pandanaran"
+				}
+			],
+			"tape": [
+				"Mie digiling subuh",
+				"Kuah bening kaldu ceker",
+				"Sambal diulek tiap pagi",
+				"Habis ya tutup"
+			]
+		},
+		"menu": {
+			"code": "Menu andalan",
+			"title": "Empat mangkuk yang paling sering dipesan",
+			"alt": "Mie ayam dengan potongan ayam kecap dan irisan daun bawang di mangkuk putih",
+			"caption": "Mie ayam biasa. Ayam dadu, sawi, daun bawang, minyak bawang.",
+			"note": "Semua porsi memakai 110 gram mie. Mau jumbo, tambah Rp 6.000. Sambal ada di meja, urusan pedas ditentukan Anda.",
+			"items": [
+				{
+					"name": "Mie ayam biasa",
+					"desc": "Ayam kecap dadu, sawi, minyak bawang. Kuah bening disajikan terpisah."
+				},
+				{
+					"name": "Mie ayam bakso",
+					"desc": "Mie ayam biasa plus tiga bakso sapi halus buatan dapur sendiri."
+				},
+				{
+					"name": "Mie ayam pangsit",
+					"desc": "Dua pangsit goreng renyah dan satu pangsit rebus yang licin."
+				},
+				{
+					"name": "Mie ayam ceker",
+					"desc": "Ceker direbus empat jam bersama kaldu, empuk sampai lepas dari tulang."
+				}
+			]
+		},
+		"ring": {
+			"code": "Meja kami",
+			"title": "Dari gerobak sampai ke mejamu",
+			"hint": "Tarik, geser, atau pakai tombol panah untuk memutar.",
+			"label": "Cincin foto menu dan harga",
+			"prev": "Menu sebelumnya",
+			"next": "Menu berikutnya",
+			"items": [
+				{
+					"name": "Mie ayam biasa",
+					"alt": "Mie ayam biasa dengan ayam kecap dan daun bawang"
+				},
+				{
+					"name": "Mie ayam sambal rawit",
+					"alt": "Semangkuk mie berkuah dengan sambal merah dan sepasang sumpit"
+				},
+				{
+					"name": "Mie goreng ayam",
+					"alt": "Mie goreng ayam dengan paprika merah di mangkuk hitam"
+				},
+				{
+					"name": "Mie mentah 500 gram",
+					"alt": "Mie mentah kuning bertabur tepung di atas talenan kayu"
+				},
+				{
+					"name": "Antar kantor, mulai 10 porsi",
+					"alt": "Penjual mendorong gerobak makanan di jalan basah saat hujan"
+				}
+			]
+		},
+		"dapur": {
+			"code": "Di balik layar",
+			"title": "Dapur kami mulai jam setengah empat",
+			"story": "Pak Wawan Hartono membuka gerobak pertamanya di pojok lampu merah ini tahun 2014. Sekarang ada satu kedai, satu cabang di Tembalang, dan empat gerobak keliling. Resepnya tetap resep ibunya: mie digiling sendiri, tidak pernah beli jadi.",
+			"alt": "Mie mentah pipih menumpuk di atas talenan kayu bertabur tepung",
+			"clock": "adonan pertama masuk mesin",
+			"clockLabel": "Jam 03.30, adonan pertama masuk mesin",
+			"caption": "Jadwal dapur dari subuh sampai tutup",
+			"colTime": "Jam",
+			"colWork": "Pekerjaan",
+			"rows": [
+				{
+					"time": "03.30",
+					"what": "Adonan diuleni",
+					"note": "Terigu, telur, dan air garam. Diuleni sampai kalis, lalu diistirahatkan."
+				},
+				{
+					"time": "04.30",
+					"what": "Mie digiling",
+					"note": "Dipipihkan tiga kali, dipotong halus. Pak Wawan sendiri yang pegang mesinnya."
+				},
+				{
+					"time": "05.15",
+					"what": "Ayam dan kaldu",
+					"note": "Ayam ditumis kecap sampai mengilap, ceker masuk panci kaldu."
+				},
+				{
+					"time": "06.00",
+					"what": "Kedai buka",
+					"note": "Gerobak keluar ke titiknya masing-masing, mangkuk pertama keluar."
+				},
+				{
+					"time": "11.00",
+					"what": "Giling kedua",
+					"note": "Adonan kedua untuk yang makan siang, supaya tetap segar."
+				},
+				{
+					"time": "14.00",
+					"what": "Tutup",
+					"note": "Mie yang tersisa tidak dijual keesokan harinya."
+				}
+			]
+		},
+		"quote": {
+			"title": "Kata pelanggan",
+			"alt": "Penjual mendorong gerobak mie di jalan yang basah oleh hujan",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"items": [
+				{
+					"text": "Tiap Jumat selepas shift malam saya pasti mampir. Kuahnya bening, ayamnya manis-gurih, dan Pak Wawan hafal saya pesan tanpa sawi.",
+					"who": "Dwi Astuti, perawat, Pandanaran"
+				},
+				{
+					"text": "Rapat tim tiap Rabu kami pesan 30 porsi. Mie dan kuah dibungkus terpisah, jadi sampai kantor tidak lembek.",
+					"who": "Rudi Santoso, admin gudang, Jl. Pemuda"
+				},
+				{
+					"text": "Anak saya cuma mau mie yang ada pangsit gorengnya. Sudah tiga tahun langganan, sambalnya selalu diulek baru.",
+					"who": "Lestari Wulandari, guru SD, Bulustalan"
+				}
+			]
+		},
+		"tarif": {
+			"code": "Daftar tarif",
+			"title": "Halaman belakang: semua harga, tanpa tanda bintang.",
+			"note": "Harga sudah termasuk pajak. Bayar tunai atau QRIS di kedai dan gerobak.",
+			"groups": [
+				{
+					"name": "Semangkuk",
+					"rows": [
+						{
+							"n": "Mie ayam biasa"
+						},
+						{
+							"n": "Mie ayam bakso",
+							"d": "3 bakso"
+						},
+						{
+							"n": "Mie ayam pangsit",
+							"d": "3 pangsit"
+						},
+						{
+							"n": "Mie ayam ceker",
+							"d": "3 ceker"
+						},
+						{
+							"n": "Mie ayam komplit",
+							"d": "bakso, pangsit, ceker"
+						},
+						{
+							"n": "Mie goreng ayam"
+						},
+						{
+							"n": "Tambah porsi jumbo",
+							"d": "mie 180 g"
+						}
+					]
+				},
+				{
+					"name": "Tambahan",
+					"rows": [
+						{
+							"n": "Pangsit goreng",
+							"d": "3 potong"
+						},
+						{
+							"n": "Bakso sapi",
+							"d": "3 biji"
+						},
+						{
+							"n": "Ceker",
+							"d": "3 potong"
+						},
+						{
+							"n": "Telur rebus"
+						},
+						{
+							"n": "Kerupuk pangsit"
+						},
+						{
+							"n": "Tambah mie",
+							"d": "50 g"
+						}
+					]
+				},
+				{
+					"name": "Minum",
+					"rows": [
+						{
+							"n": "Es teh manis"
+						},
+						{
+							"n": "Teh hangat"
+						},
+						{
+							"n": "Es jeruk"
+						},
+						{
+							"n": "Air mineral"
+						}
+					]
+				},
+				{
+					"name": "Bawa pulang dan antar",
+					"rows": [
+						{
+							"n": "Mie mentah",
+							"d": "500 gram"
+						},
+						{
+							"n": "Paket kantor per porsi",
+							"d": "mulai 10 porsi"
+						},
+						{
+							"n": "Ongkos antar di atas 3 km"
+						}
+					]
+				}
+			]
+		},
+		"faq": {
+			"code": "Surat pembaca",
+			"title": "Yang sering ditanyakan pelanggan",
+			"lead": "Pertanyaan lain? Telepon kami, biasanya diangkat sebelum jam sibuk.",
+			"q": "T",
+			"a": "J",
+			"items": [
+				{
+					"q": "Apakah mie dan ayamnya halal?",
+					"a": "Ya. Ayam dari pemotong langganan, bakso dari daging sapi, dan dapur kami tidak menyimpan bahan haram sama sekali."
+				},
+				{
+					"q": "Bisa pesan antar ke kantor?",
+					"a": "Bisa, mulai 10 porsi. Mie dan kuah dibungkus terpisah. Dalam radius 3 km dari Pandanaran tanpa ongkos antar."
+				},
+				{
+					"q": "Antre jam makan siang berapa lama?",
+					"a": "Jam 12 sampai 13 paling ramai, antre sekitar 10 sampai 15 menit. Pesan lewat formulir di halaman ini, mangkuk Anda kami siapkan, tinggal diambil."
+				},
+				{
+					"q": "Bisa tanpa sawi atau tanpa penyedap?",
+					"a": "Bisa. Bilang saja saat memesan. Kuah kami tidak diberi penyedap tambahan, gurihnya dari kaldu ceker."
+				},
+				{
+					"q": "Bayarnya bagaimana?",
+					"a": "Tunai atau QRIS, di kedai maupun di gerobak."
+				},
+				{
+					"q": "Gerobak keliling mangkal di mana?",
+					"a": "Jadwal dan titiknya ada di bagian lokasi di bawah. Kalau ragu, telepon 0812-5550-0147."
+				}
+			]
+		},
+		"loc": {
+			"code": "Kolofon",
+			"title": "Cari lampu merahnya, kami di pojoknya.",
+			"address": "Jl. Pandanaran No. 37, pojok lampu merah, Semarang Tengah 50134",
+			"phone": "0812-5550-0147",
+			"hoursTitle": "Jam buka kedai",
+			"hours": [
+				{
+					"d": "Senin sampai Sabtu",
+					"t": "06.00-14.00"
+				},
+				{
+					"d": "Minggu",
+					"t": "06.00-12.00"
+				},
+				{
+					"d": "Libur nasional",
+					"t": "06.00-12.00"
+				}
+			],
+			"cartsTitle": "Gerobak keliling",
+			"carts": [
+				{
+					"n": "Gerobak 1",
+					"p": "Depan SD Tunas Bangsa",
+					"t": "06.00-09.00"
+				},
+				{
+					"n": "Gerobak 2",
+					"p": "Gerbang Pasar Johar Baru",
+					"t": "06.00-10.00"
+				},
+				{
+					"n": "Gerobak 3",
+					"p": "Jl. Pemuda, deretan ruko",
+					"t": "10.30-14.00"
+				},
+				{
+					"n": "Gerobak 4",
+					"p": "Pintu belakang kampus",
+					"t": "07.00-11.00"
+				}
+			],
+			"order": "Pesan semangkuk",
+			"mapLabel": "Peta ilustrasi: kedai di pojok persimpangan lampu merah Jl. Pandanaran",
+			"street1": "JL. PANDANARAN",
+			"street2": "JL. PAHLAWAN",
+			"pin": "KEDAI BANGJO",
+			"light": "LAMPU MERAH"
+		},
+		"footer": {
+			"tag": "Mie ayam digiling sendiri sejak 2014.",
+			"find": "Alamat",
+			"open": "Buka",
+			"hours": "Senin sampai Sabtu 06.00 sampai 14.00, Minggu 06.00 sampai 12.00",
+			"social": "Instagram @mieayambangjo",
+			"more": "Lainnya",
+			"staff": "Masuk untuk staf",
+			"credit": "Template oleh SumberDev"
+		},
+		"order": {
+			"title": "Pesan semangkuk",
+			"demo": "Formulir contoh: pesanan tidak dikirim ke mana pun.",
+			"submit": "Kirim pesanan",
+			"fName": "Nama",
+			"fPhone": "Nomor HP",
+			"fMenu": "Menu",
+			"fQty": "Jumlah porsi",
+			"fSlot": "Ambil jam",
+			"fNote": "Catatan",
+			"notePh": "Contoh: tanpa sawi, sambal dipisah",
+			"total": "Perkiraan total",
+			"qtyError": "Isi 1 sampai 30 porsi.",
+			"toast": "Pesanan tercatat (contoh).",
+			"doneTitle": "Pesanan tercatat",
+			"doneText": "Ini hanya contoh tampilan. Pada usaha sungguhan, tiket ini sampai ke dapur.",
+			"menus": [
+				"Mie ayam biasa",
+				"Mie ayam bakso",
+				"Mie ayam pangsit",
+				"Mie ayam ceker",
+				"Mie ayam komplit",
+				"Mie goreng ayam"
+			]
+		}
+	}
+}

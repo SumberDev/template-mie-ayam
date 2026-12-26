@@ -1,0 +1,723 @@
+{
+	"brand": {
+		"name": "Mie Ayam Bangjo",
+		"kind": "Mie Ayam",
+		"short": "Bangjo"
+	},
+	"meta": {
+		"description": "Mie Ayam Bangjo, a chicken noodle shop at the red-light corner of Pandanaran, Semarang. Noodles pressed at dawn, soy-glazed chicken cooked slow, open every day from 6 am."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Indonesian",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "Follow system",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"dashboard": "Home",
+		"produksi": "Noodle Production",
+		"penjualan": "Portion Sales",
+		"bahan": "Ingredient Stock",
+		"gerobak": "Branches & Carts",
+		"laba": "Profit Report",
+		"settings": "Settings"
+	},
+	"navbar": {
+		"search": "Find a page",
+		"profile": "My profile",
+		"logout": "Log out"
+	},
+	"action": {
+		"save": "Save",
+		"saveChanges": "Save changes",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"saved": "Changes saved.",
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email.",
+		"phone": "Enter a valid mobile number starting with 08.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number, 0 or more.",
+		"agree": "Please tick the agreement first."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"businessName": "Business name",
+		"phone": "Mobile number",
+		"address": "Address"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "No matching records yet.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"sold": "Sold out",
+		"little": "Few left",
+		"much": "Lots left",
+		"empty": "Out",
+		"low": "Low",
+		"safe": "OK",
+		"cart_open": "Open",
+		"cart_closed": "Closed",
+		"cart_service": "Servicing",
+		"remit_ok": "Matched",
+		"remit_short": "Short",
+		"remit_closed": "Off"
+	},
+	"variant": {
+		"biasa": "Plain chicken noodles",
+		"bakso": "With meatballs",
+		"pangsit": "With wontons",
+		"ceker": "With chicken feet",
+		"komplit": "The works"
+	},
+	"pay": {
+		"cash": "Cash",
+		"qris": "QRIS"
+	},
+	"weekday": {
+		"d1": "Mon",
+		"d2": "Tue",
+		"d3": "Wed",
+		"d4": "Thu",
+		"d5": "Fri",
+		"d6": "Sat",
+		"d0": "Sun"
+	},
+	"col": {
+		"date": "Date",
+		"id": "ID",
+		"cart": "Outlet",
+		"status": "Status",
+		"total": "Total"
+	},
+	"prod": {
+		"col": {
+			"batch": "Batch",
+			"flour": "Flour (kg)",
+			"egg": "Eggs",
+			"noodle": "Noodles (kg)",
+			"portion": "Per portion",
+			"sold": "Sold (kg)",
+			"left": "Left (kg)"
+		},
+		"batch": {
+			"pagi": "Dawn 4:30",
+			"siang": "Midday 11:00"
+		},
+		"add": "Log a batch",
+		"search": "Search code or date",
+		"filter": "All leftover states",
+		"s": {
+			"noodle": "Noodles today",
+			"left": "Left today",
+			"flour": "Flour used",
+			"portions": "Portions made",
+			"portionsHint": "from sold noodles at 110 g each"
+		}
+	},
+	"sales": {
+		"col": {
+			"time": "Time",
+			"variant": "Variant",
+			"qty": "Portions",
+			"price": "Price",
+			"pay": "Payment"
+		},
+		"add": "Log a sale",
+		"search": "Search code, variant, or outlet",
+		"filter": "All variants",
+		"s": {
+			"perDay": "Portions per day",
+			"mix": "Variant mix",
+			"pay": "Cash vs QRIS",
+			"portions": "portions"
+		}
+	},
+	"stock": {
+		"col": {
+			"name": "Ingredient",
+			"cat": "Type",
+			"stock": "Stock",
+			"min": "Minimum",
+			"lastBuy": "Last purchase",
+			"supplier": "Supplier",
+			"unit": "Unit"
+		},
+		"cat": {
+			"protein": "Protein",
+			"veg": "Vegetables",
+			"spice": "Seasoning",
+			"staple": "Staples",
+			"drink": "Drinks",
+			"energy": "Fuel",
+			"pack": "Packaging"
+		},
+		"add": "Add ingredient",
+		"search": "Search ingredient or supplier",
+		"filter": "All stock states",
+		"s": {
+			"low": "To restock",
+			"lowHint": "{empty} items are out",
+			"ratio": "Lowest (% of minimum)",
+			"status": "Stock status",
+			"items": "items"
+		}
+	},
+	"cart": {
+		"col": {
+			"seller": "Seller",
+			"portions": "Portions",
+			"due": "Expected",
+			"paid": "Remitted"
+		},
+		"add": "Log a remittance",
+		"search": "Search seller or date",
+		"filter": "All outlets",
+		"portionsToday": "portions today",
+		"s": {
+			"rank": "Remitted, 7 days",
+			"status": "Outlet status",
+			"points": "outlets",
+			"short": "Short remittances",
+			"shortYes": "Needs a look",
+			"shortNo": "All matched"
+		}
+	},
+	"profit": {
+		"col": {
+			"portions": "Portions",
+			"revenue": "Revenue",
+			"cogs": "Food cost",
+			"gas": "Gas",
+			"rent": "Rent",
+			"profit": "Profit",
+			"margin": "Margin"
+		},
+		"add": "Log daily profit",
+		"search": "Search code, date, or outlet",
+		"s": {
+			"trend": "Daily profit",
+			"margin": "Margin",
+			"target": "target 25%",
+			"cost": "Where it goes"
+		}
+	},
+	"dash": {
+		"website": "View website",
+		"kpiLabel": "Today in numbers",
+		"kpi": {
+			"revenue": "Revenue",
+			"portions": "Portions",
+			"noodle": "Noodles",
+			"profit": "Profit",
+			"left": "Leftover"
+		},
+		"portions": {
+			"title": "Portions by variant"
+		},
+		"period": "Period",
+		"days": "{n} days",
+		"unit": "portions",
+		"rank": {
+			"title": "Top variants"
+		},
+		"guests": {
+			"title": "Customers",
+			"returning": "Returning",
+			"new": "New",
+			"center": "30 days"
+		},
+		"heat": {
+			"title": "Busy hours"
+		},
+		"map": {
+			"title": "Shop floor plan",
+			"label": "Floor plan of the shop and carts. Pick a room to open its page.",
+			"kg": "{n} kg today",
+			"portions": "{n} portions today",
+			"short": "{n} items to restock",
+			"points": "{n} selling points",
+			"door": "Door",
+			"street": "Pandanaran St."
+		},
+		"target": {
+			"title": "30-day target",
+			"sub": "of target",
+			"done": "Reached",
+			"goal": "Goal"
+		},
+		"trend": {
+			"title": "Daily revenue",
+			"now": "Last 30 days",
+			"prev": "Previous 30 days"
+		}
+	},
+	"settings": {
+		"profile": "Business profile",
+		"appearance": "Appearance",
+		"theme": "Theme",
+		"language": "Language",
+		"notifications": "Alerts",
+		"notifLow": "Low ingredients",
+		"notifShort": "Short remittance",
+		"notifDaily": "Daily summary"
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "That address does not exist. Maybe the bowl is already gone.",
+		"home": "Back to the website"
+	},
+	"auth": {
+		"back": "Back to website",
+		"greeting": "Mie Ayam Bangjo admin panel",
+		"demoNote": "Demo page: nothing is sent to a server.",
+		"login": {
+			"title": "Sign in",
+			"subtitle": "For the owner and cart sellers.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "New seller?",
+			"register": "Register",
+			"success": "Signed in."
+		},
+		"register": {
+			"title": "Seller registration",
+			"subtitle": "Request panel access for your cart or branch.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I agree to follow the daily remittance rules.",
+			"submit": "Create account",
+			"haveAccount": "Already registered?",
+			"login": "Sign in",
+			"success": "Account created."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "Enter your account email. We will send a reset link.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link is on its way."
+		}
+	},
+	"landing": {
+		"title": "Mie Ayam Bangjo: noodles pressed at dawn at the Pandanaran red-light corner, Semarang",
+		"nav": {
+			"label": "Page menu",
+			"menu": "Menu",
+			"dapur": "Kitchen",
+			"tarif": "Prices",
+			"tanya": "Q&A",
+			"lokasi": "Find us",
+			"order": "Order",
+			"login": "Staff",
+			"loginFull": "Staff sign in",
+			"open": "Open page menu",
+			"close": "Close page menu"
+		},
+		"hero": {
+			"kind": "Mie Ayam",
+			"name": "Bangjo",
+			"lead": "Noodles pressed at dawn today, soy-glazed chicken cooked slow, a clear broth from chicken-feet stock. At the red-light corner of Pandanaran, Semarang.",
+			"order": "Order a bowl",
+			"menu": "See the menu",
+			"visual": "A bowl of chicken noodles with spring onion on a steel plate",
+			"covers": [
+				{
+					"k": "c1",
+					"title": "Sweet-savoury chicken",
+					"text": "Plain bowl, Rp 18.000"
+				},
+				{
+					"k": "c2",
+					"title": "Crisp fried wontons",
+					"text": "Three pieces, Rp 6.000"
+				},
+				{
+					"k": "c3",
+					"title": "Open 6 am to 2 pm",
+					"text": "Pandanaran red-light corner"
+				}
+			],
+			"tape": [
+				"Noodles pressed at dawn",
+				"Clear chicken-feet broth",
+				"Sambal ground fresh daily",
+				"When it is gone, we close"
+			]
+		},
+		"menu": {
+			"code": "House favourites",
+			"title": "The four bowls people order most",
+			"alt": "Chicken noodles with soy-glazed chicken and spring onion in a white bowl",
+			"caption": "The plain bowl. Diced chicken, greens, spring onion, shallot oil.",
+			"note": "Every bowl uses 110 g of noodles. Want it jumbo? Add Rp 6.000. Sambal is on the table, you decide the heat.",
+			"items": [
+				{
+					"name": "Plain chicken noodles",
+					"desc": "Diced soy chicken, greens, shallot oil. Clear broth served on the side."
+				},
+				{
+					"name": "With meatballs",
+					"desc": "The plain bowl plus three smooth beef meatballs made in our own kitchen."
+				},
+				{
+					"name": "With wontons",
+					"desc": "Two crisp fried wontons and one silky boiled one."
+				},
+				{
+					"name": "With chicken feet",
+					"desc": "Chicken feet simmered four hours in the stock, tender to the bone."
+				}
+			]
+		},
+		"ring": {
+			"code": "Our table",
+			"title": "From our cart to your table",
+			"hint": "Drag, swipe, or use the arrows to spin.",
+			"label": "Ring of menu photos and prices",
+			"prev": "Previous item",
+			"next": "Next item",
+			"items": [
+				{
+					"name": "Plain bowl",
+					"alt": "Plain chicken noodles with soy chicken and spring onion"
+				},
+				{
+					"name": "Chilli sambal bowl",
+					"alt": "A bowl of noodle soup with red sambal and chopsticks"
+				},
+				{
+					"name": "Fried chicken noodles",
+					"alt": "Fried chicken noodles with red pepper in a black bowl"
+				},
+				{
+					"name": "Fresh noodles, 500 g",
+					"alt": "Fresh yellow noodles dusted with flour on a wooden board"
+				},
+				{
+					"name": "Office delivery, 10 bowls up",
+					"alt": "A seller pushing a food cart along a wet street in the rain"
+				}
+			]
+		},
+		"dapur": {
+			"code": "Behind the scenes",
+			"title": "Our kitchen starts at half past three",
+			"story": "Pak Wawan Hartono opened his first cart at this very red-light corner in 2014. Today there is one shop, one branch in Tembalang, and four roaming carts. The recipe is still his mother's: noodles pressed in-house, never bought ready-made.",
+			"alt": "Flat fresh noodles piled on a floured wooden board",
+			"clock": "first dough goes into the press",
+			"clockLabel": "At 03:30 the first dough goes into the press",
+			"caption": "Kitchen schedule from dawn to closing",
+			"colTime": "Time",
+			"colWork": "Work",
+			"rows": [
+				{
+					"time": "03.30",
+					"what": "Dough is kneaded",
+					"note": "Flour, egg, and salt water. Kneaded until smooth, then left to rest."
+				},
+				{
+					"time": "04.30",
+					"what": "Noodles are pressed",
+					"note": "Rolled flat three times, cut thin. Pak Wawan runs the machine himself."
+				},
+				{
+					"time": "05.15",
+					"what": "Chicken and stock",
+					"note": "Chicken is wok-fried in soy until glossy, feet go into the stock pot."
+				},
+				{
+					"time": "06.00",
+					"what": "Doors open",
+					"note": "Carts roll out to their spots, the first bowl goes out."
+				},
+				{
+					"time": "11.00",
+					"what": "Second pressing",
+					"note": "A second dough for the lunch crowd, so it stays fresh."
+				},
+				{
+					"time": "14.00",
+					"what": "Closing",
+					"note": "Leftover noodles are never sold the next day."
+				}
+			]
+		},
+		"quote": {
+			"title": "Customers say",
+			"alt": "A seller pushing a noodle cart along a rain-soaked street",
+			"prev": "Previous review",
+			"next": "Next review",
+			"items": [
+				{
+					"text": "Every Friday after my night shift I stop by. Clear broth, sweet-savoury chicken, and Pak Wawan remembers I skip the greens.",
+					"who": "Dwi Astuti, nurse, Pandanaran"
+				},
+				{
+					"text": "Every Wednesday we order 30 bowls for the team meeting. Noodles and broth come packed apart, so nothing goes soggy.",
+					"who": "Rudi Santoso, warehouse admin, Jl. Pemuda"
+				},
+				{
+					"text": "My son only eats the bowl with fried wontons. Three years as regulars, and the sambal is always freshly ground.",
+					"who": "Lestari Wulandari, primary teacher, Bulustalan"
+				}
+			]
+		},
+		"tarif": {
+			"code": "Price list",
+			"title": "The back page: every price, no asterisks.",
+			"note": "Prices include tax. Pay cash or QRIS at the shop and carts.",
+			"groups": [
+				{
+					"name": "Bowls",
+					"rows": [
+						{
+							"n": "Plain chicken noodles"
+						},
+						{
+							"n": "With meatballs",
+							"d": "3 meatballs"
+						},
+						{
+							"n": "With wontons",
+							"d": "3 wontons"
+						},
+						{
+							"n": "With chicken feet",
+							"d": "3 feet"
+						},
+						{
+							"n": "The works",
+							"d": "meatballs, wontons, feet"
+						},
+						{
+							"n": "Fried chicken noodles"
+						},
+						{
+							"n": "Make it jumbo",
+							"d": "180 g noodles"
+						}
+					]
+				},
+				{
+					"name": "Extras",
+					"rows": [
+						{
+							"n": "Fried wontons",
+							"d": "3 pieces"
+						},
+						{
+							"n": "Beef meatballs",
+							"d": "3 pieces"
+						},
+						{
+							"n": "Chicken feet",
+							"d": "3 pieces"
+						},
+						{
+							"n": "Boiled egg"
+						},
+						{
+							"n": "Wonton crackers"
+						},
+						{
+							"n": "Extra noodles",
+							"d": "50 g"
+						}
+					]
+				},
+				{
+					"name": "Drinks",
+					"rows": [
+						{
+							"n": "Sweet iced tea"
+						},
+						{
+							"n": "Hot tea"
+						},
+						{
+							"n": "Iced orange"
+						},
+						{
+							"n": "Bottled water"
+						}
+					]
+				},
+				{
+					"name": "Takeaway and delivery",
+					"rows": [
+						{
+							"n": "Fresh noodles",
+							"d": "500 g"
+						},
+						{
+							"n": "Office pack, per bowl",
+							"d": "from 10 bowls"
+						},
+						{
+							"n": "Delivery beyond 3 km"
+						}
+					]
+				}
+			]
+		},
+		"faq": {
+			"code": "Readers' letters",
+			"title": "What customers often ask",
+			"lead": "Something else? Give us a call, we usually pick up before the rush.",
+			"q": "Q",
+			"a": "A",
+			"items": [
+				{
+					"q": "Is everything halal?",
+					"a": "Yes. Chicken comes from our regular slaughterhouse, the meatballs are beef, and our kitchen holds nothing non-halal."
+				},
+				{
+					"q": "Can you deliver to offices?",
+					"a": "Yes, from 10 bowls. Noodles and broth are packed separately. Free delivery within 3 km of Pandanaran."
+				},
+				{
+					"q": "How long is the lunch queue?",
+					"a": "Between noon and 1 pm it is busiest, about a 10 to 15 minute wait. Order through the form on this page and we will have your bowl ready."
+				},
+				{
+					"q": "Can I skip the greens or the flavour enhancer?",
+					"a": "Of course, just say so when ordering. We add no extra enhancer to the broth, the savouriness comes from the chicken-feet stock."
+				},
+				{
+					"q": "How do I pay?",
+					"a": "Cash or QRIS, at the shop and at the carts."
+				},
+				{
+					"q": "Where do the carts park?",
+					"a": "Spots and hours are listed in the location section below. Unsure? Call 0812-5550-0147."
+				}
+			]
+		},
+		"loc": {
+			"code": "Colophon",
+			"title": "Find the red light, we are on the corner.",
+			"address": "Jl. Pandanaran No. 37, at the red-light corner, Central Semarang 50134",
+			"phone": "0812-5550-0147",
+			"hoursTitle": "Shop hours",
+			"hours": [
+				{
+					"d": "Monday to Saturday",
+					"t": "06.00-14.00"
+				},
+				{
+					"d": "Sunday",
+					"t": "06.00-12.00"
+				},
+				{
+					"d": "Public holidays",
+					"t": "06.00-12.00"
+				}
+			],
+			"cartsTitle": "Roaming carts",
+			"carts": [
+				{
+					"n": "Cart 1",
+					"p": "In front of Tunas Bangsa school",
+					"t": "06.00-09.00"
+				},
+				{
+					"n": "Cart 2",
+					"p": "Johar Baru market gate",
+					"t": "06.00-10.00"
+				},
+				{
+					"n": "Cart 3",
+					"p": "Jl. Pemuda shophouses",
+					"t": "10.30-14.00"
+				},
+				{
+					"n": "Cart 4",
+					"p": "Back gate of the campus",
+					"t": "07.00-11.00"
+				}
+			],
+			"order": "Order a bowl",
+			"mapLabel": "Illustrated map: the shop at the red-light junction on Jl. Pandanaran",
+			"street1": "JL. PANDANARAN",
+			"street2": "JL. PAHLAWAN",
+			"pin": "BANGJO SHOP",
+			"light": "RED LIGHT"
+		},
+		"footer": {
+			"tag": "Chicken noodles pressed in-house since 2014.",
+			"find": "Find us",
+			"open": "Open",
+			"hours": "Monday to Saturday 6 am to 2 pm, Sunday 6 am to 12 noon",
+			"social": "Instagram @mieayambangjo",
+			"more": "More",
+			"staff": "Staff sign in",
+			"credit": "Template by SumberDev"
+		},
+		"order": {
+			"title": "Order a bowl",
+			"demo": "Sample form: nothing is actually sent.",
+			"submit": "Send order",
+			"fName": "Name",
+			"fPhone": "Mobile number",
+			"fMenu": "Menu",
+			"fQty": "Portions",
+			"fSlot": "Pick up at",
+			"fNote": "Note",
+			"notePh": "E.g. no greens, sambal on the side",
+			"total": "Estimated total",
+			"qtyError": "Enter 1 to 30 portions.",
+			"toast": "Order noted (sample).",
+			"doneTitle": "Order noted",
+			"doneText": "This is only a sample. In a real shop this ticket would reach the kitchen.",
+			"menus": [
+				"Plain chicken noodles",
+				"With meatballs",
+				"With wontons",
+				"With chicken feet",
+				"The works",
+				"Fried chicken noodles"
+			]
+		}
+	}
+}
